@@ -1,0 +1,15 @@
+# Public Project GHOST presentation: explicitly approved files only.
+*
+!/.gitignore
+!/README.md
+!/assets/
+!/assets/screenshots/
+!/docs/
+!/assets/project-ghost-cover.png
+!/assets/project-ghost-poster.webp
+!/assets/screenshots/ECS_GHOST_01_Four_Modes.png
+!/assets/screenshots/ECS_GHOST_02_Activation.png
+!/assets/screenshots/ECS_GHOST_03_Scan_Redacted.png
+!/docs/operating-modes.md
+!/docs/installed-layout.md
+!/docs/verification-summary.md
