@@ -43,6 +43,18 @@ The documented Tor enforcement boundary covers the desktop user, with supported 
 
 The local operator uses the program's status interface and the delivered workstation guidance to check the current state. Future changes and deployments require their own applicable verification records.
 
+## Subsequent changes and validation status
+
+The **37 OK / 0 FAIL**, **4/4 profiles passed** and **zero reported VPN errors** above remain historical v1.8 results from 4 December 2026. They do not certify a later routing design, dedicated private bridges, gateway/workstation isolation or another VPN provider.
+
+The updated delivery specification adds a direct Tor path without an added VPN layer for Tor/.onion privacy access. Dedicated private bridges and gateway/workstation isolation are committed implementation upgrades; the selected alternative VPN provider also requires integration validation. These changes need new records for their actual build and platform.
+
+Verification records should identify the build/configuration, profile, test identity and privilege, network location, application, route, expected outcome, observed result and applicable logs. They should cover approved operation, denied bypass/fallback, DNS and IPv4/IPv6 paths, VPN/Tor loss, profile transitions, restart, update and restoration. Gateway isolation additionally requires testing the workstation's denied direct-egress path and its actual privilege boundary.
+
+Record readiness again on the revised deployment. Acceptance includes required assessment tools, normal business/workstation functions, hardening persistence, performance and a tested rollback/recovery route. The delivered handbook and assessment report are updated to match those results.
+
+[Privacy architecture, feature status and delivery requirements](privacy-architecture.md)
+
 ## Screenshot dates
 
 The three public interface images were captured on 3 December 2026 and retain their original terminal wording. Current written instructions follow the 4 December v1.8 baseline. The earlier WHITE GRAY hardware-MAC option shown in the interface capture is superseded by the documented normal WHITE GRAY behaviour.

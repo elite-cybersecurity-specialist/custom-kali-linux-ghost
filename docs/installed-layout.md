@@ -37,6 +37,14 @@ The installed program's source package is organised into the following component
 | `tests/` | Program verification and profile-transition tests. |
 | Installation, update and removal scripts | Controlled deployment, update and restoration operations. |
 
+## Architecture upgrades and this map
+
+The locations above describe the existing v1.8 installation. Gateway/workstation isolation and dedicated private bridges are committed upgrades whose final host roles, configuration locations and recovery procedures will be documented after implementation and validation. This map does not present an unbuilt gateway or private bridge as installed.
+
+Only generic component roles belong in the public map. Bridge endpoints, VPN accounts, credentials, gateway addresses, operator identities and customer network details stay in the protected deployment documentation.
+
+[Updated privacy architecture and verification requirements](privacy-architecture.md)
+
 ## Configuration and data handling
 
 Only standard program paths and component roles are published here. Deployment configuration values, credentials, network/bridge/server identifiers, saved original settings, raw test output, engagement recordings and private backup inventories remain protected.

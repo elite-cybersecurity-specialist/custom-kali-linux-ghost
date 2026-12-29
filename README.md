@@ -14,7 +14,7 @@ Elite Cybersecurity Specialist (ECS) brings workstation hardening, assessment wo
 
 This repository presents the program, its four modes, documented installation layout and sanitised demonstrations. ECS arranges workstation provisioning, software delivery and support directly with the client.
 
-[Four modes](#one-system-four-modes) | [What is automated](#what-project-ghost-automates) | [Screenshots](#program-screenshots) | [Installed layout](docs/installed-layout.md) | [Recorded results](docs/verification-summary.md) | [Price and contact](#package-and-contact)
+[Four modes](#one-system-four-modes) | [What is automated](#what-project-ghost-automates) | [VPN and Tor](#vpn-providers-and-tor-privacy) | [Privacy architecture](docs/privacy-architecture.md) | [Screenshots](#program-screenshots) | [Installed layout](docs/installed-layout.md) | [Recorded results](docs/verification-summary.md) | [Price and contact](#package-and-contact)
 
 ## Start prepared. Run one command.
 
@@ -67,6 +67,31 @@ Preparing an assessment workstation involves multiple settings that must work to
 
 The underlying ECS workstation configuration also covers selected operating-system, authentication, service-exposure, browser, network and audit controls. Required assessment tools, USB functionality and system maintenance remain part of the agreed setup and compatibility checks.
 
+## VPN providers and Tor privacy
+
+**Project GHOST uses NordVPN as its default tested VPN provider. Customers may use alternative compatible VPN providers, subject to integration and security validation.**
+
+VPN-based assessment modes and Tor-based privacy workflows have separate routing requirements. The updated ECS delivery specification requires **direct Tor connectivity without an added VPN layer for Tor/.onion privacy access**. In the selective mode, any non-Tor assessment traffic remains a separately controlled VPN path. Route selection, DNS, IPv4/IPv6 handling and failure behaviour must be verified on the delivered configuration.
+
+The recorded v1.8 desktop-user Tor boundary remains the baseline: covered user TCP/DNS traffic is handled by the profile, unsupported traffic is blocked, and root/system services are outside that user-level boundary. The direct-Tor delivery requirement and architectural upgrades require their own runtime validation; the historical profile results below are retained with their original scope.
+
+### Integrated controls and delivery upgrades
+
+| Control or capability | Status and delivery scope |
+| --- | --- |
+| NordVPN integration | Implemented; default tested VPN provider in the documented ECS baseline. |
+| Tor integration and obfs4 bridge support | Implemented in the supplied ECS configuration. Bridge addresses, credentials and transport settings remain private. |
+| Fail-closed network protection and DNS leak-prevention controls | Implemented for the configured profile boundary; applicable routing and failure checks form part of delivery validation. |
+| Fingerprint-related profile controls | Implemented for the supported profile settings; application and browser behaviour are assessed separately. |
+| Direct Tor route without an added VPN layer | Required in the updated Tor/.onion privacy delivery specification; revised routing awaits deployment validation. |
+| Dedicated private bridges | Committed delivery upgrade; implementation and independent validation pending. |
+| Gateway/workstation isolation | Committed architectural upgrade; implementation and independent validation pending. |
+| Alternative VPN providers | Supported as an integration option, subject to compatibility and security validation for the selected provider. |
+
+ECS first records a read-only baseline, then implements the agreed changes while preserving required hardening, tools and performance. Updated routing and isolation receive positive/negative, failure and recovery tests before their results are incorporated into the delivered handbook and assessment report.
+
+[Privacy architecture, delivery requirements and verification](docs/privacy-architecture.md)
+
 ## Recorded verification results
 
 | Recorded check | Result |
@@ -115,6 +140,8 @@ The documented installation separates the user commands, shared program logic, i
 <details>
 <summary>View the complete ECS Custom Kali Linux / Project GHOST poster</summary>
 
+Original product artwork is retained. The written mode descriptions and delivery-status table define the traffic covered and the status of subsequent upgrades.
+
 ![ECS Custom Kali Linux Project GHOST poster, with the four modes and the single-command time-saving message.](assets/project-ghost-poster.webp)
 
 </details>
@@ -140,3 +167,4 @@ For authorised security assessments, professional workstation use and privacy re
 [<img src="https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/assets/ecs-2026/source-images/contact/ecs-official-digital-name-card.png" alt="Original ECS digital name card for Yuhisern Navaratnam, Cybersecurity Engineer" width="525">](https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/assets/ecs-2026/source-images/contact/ecs-official-digital-name-card.png)
 
 **Pentest . Remediate . Harden . Improvise**
+
