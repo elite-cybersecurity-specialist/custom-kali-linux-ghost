@@ -139,4 +139,4 @@ For authorised security assessments, professional workstation use and privacy re
 
 [<img src="https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/assets/ecs-2026/source-images/contact/ecs-official-digital-name-card.png" alt="Original ECS digital name card for Yuhisern Navaratnam, Cybersecurity Engineer" width="525">](https://raw.githubusercontent.com/elite-cybersecurity-specialist/company-profile/main/assets/ecs-2026/source-images/contact/ecs-official-digital-name-card.png)
 
-**HARDEN. TEST. VERIFY. IMPROVE.**
+**Pentest . Remediate . Harden . Improvise**
